@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><h1>User Data</h1></center>
+    <center>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Phone Number</th>
+            <th>Gender</th>
+        </tr>
+        {% for s in Student_data %}
+        <tr>
+            <td>{{s.name}}</td>
+            <td>{{s.phone_number}}</td>
+            <td>{{s.gender}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    </center>
+</body>
+</html>
